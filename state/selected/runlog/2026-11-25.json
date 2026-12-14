@@ -1,0 +1,9 @@
+{
+  "domain": "selected",
+  "run_date": "2026-11-25",
+  "trigger": "publish",
+  "stages": {
+    "forward_selected": 1
+  },
+  "updated_at": "2026-11-25T16:24:26+08:00"
+}

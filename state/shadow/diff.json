@@ -1,0 +1,82 @@
+{
+  "tolerance": 1e-09,
+  "by_variant": {
+    "etf/dividend": {
+      "verdict": "NOT-STARTED",
+      "hint": "shadow 尚未自产该 payload"
+    },
+    "etf/hs300": {
+      "verdict": "NOT-STARTED",
+      "hint": "shadow 尚未自产该 payload"
+    },
+    "etf/sector": {
+      "verdict": "NOT-STARTED",
+      "hint": "shadow 尚未自产该 payload"
+    },
+    "quant-lab/blackbox": {
+      "data_date_equal": true,
+      "kpi_equal": true,
+      "sha_equal": true,
+      "max_kpi_delta": 0.0,
+      "kpi_deltas": {},
+      "payload_sha": {
+        "shadow": "710fc7823f063ee7",
+        "legacy": "710fc7823f063ee7"
+      },
+      "data_date": {
+        "shadow": "2026-09-11",
+        "legacy": "2026-09-11"
+      },
+      "verdict": "PROMOTE-READY",
+      "hint": "逐位一致（data_date + KPI + 归一化指纹）"
+    },
+    "quant-lab/momentum": {
+      "data_date_equal": true,
+      "kpi_equal": true,
+      "sha_equal": true,
+      "max_kpi_delta": 0.0,
+      "kpi_deltas": {},
+      "payload_sha": {
+        "shadow": "710fc7823f063ee7",
+        "legacy": "710fc7823f063ee7"
+      },
+      "data_date": {
+        "shadow": "2026-09-11",
+        "legacy": "2026-09-11"
+      },
+      "verdict": "PROMOTE-READY",
+      "hint": "逐位一致（data_date + KPI + 归一化指纹）"
+    },
+    "stock/screen": {
+      "verdict": "NOT-STARTED",
+      "hint": "shadow 尚未自产该 payload"
+    }
+  },
+  "by_domain": {
+    "etf": {
+      "verdict": "NOT-STARTED",
+      "hint": "shadow 尚未自产该 payload"
+    },
+    "quant-lab": {
+      "data_date_equal": true,
+      "kpi_equal": true,
+      "sha_equal": true,
+      "max_kpi_delta": 0.0,
+      "kpi_deltas": {},
+      "payload_sha": {
+        "shadow": "710fc7823f063ee7",
+        "legacy": "710fc7823f063ee7"
+      },
+      "data_date": {
+        "shadow": "2026-09-11",
+        "legacy": "2026-09-11"
+      },
+      "verdict": "PROMOTE-READY",
+      "hint": "逐位一致（data_date + KPI + 归一化指纹）"
+    },
+    "stock": {
+      "verdict": "NOT-STARTED",
+      "hint": "shadow 尚未自产该 payload"
+    }
+  }
+}
